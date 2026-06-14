@@ -1,0 +1,175 @@
+
+.body {
+    max-width: 1200px;
+}
+
+.header {
+    background-color: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 20px;
+}
+
+.header__logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 20px;
+    font-weight: bold;
+    color: #F7C948;
+}
+
+.product-list__title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 30px 40px 20px;
+}
+
+.product-list__title-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+}
+
+.product-list__register-link {
+    background-color: #F7C948;
+    color: black;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.product-list__main {
+    display: flex;
+    gap: 40px;
+    margin: 0 40px;
+}
+
+.product-list__search {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 200px;
+}
+
+.product-list__search-box {
+    height: 40px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+    padding: 0 15px;
+    color: #555;
+}
+
+.product-list__search-button {
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    background-color: #F7C948;
+    color: #555;
+    cursor: pointer;
+}
+
+.product-list__sort-label {
+    font-weight: bold;
+    color: #333;
+}
+
+.product-list__sort-select {
+    height: 40px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    padding: 10px;
+    color: #A9A9A9;
+    background-color: #fff;
+}
+
+.product-list__items {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.product-list__item {
+    width: 100%;
+    height: 300px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    text-align: center;
+    gap: 10px;
+}
+
+.product-list__item-card {
+    width: 100%;
+    height: 80%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.product-list__item-content {
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+}
+
+.product-list__pagination {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 30px 0;
+}
+/* ソートバッジ */
+.sort-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff7d6;
+    /* 薄い黄色 */
+    border: 2px solid #ffd24d;
+    /* 黄色のアウトライン */
+    color: #6b4a00;
+    /* テキスト色（濃いめ） */
+    padding: 8px 12px;
+    border-radius: 999px;
+    /* 丸み */
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 16px;
+}
+
+/* テキスト */
+.sort-badge__text {
+    display: inline-block;
+    line-height: 1;
+}
+
+/* 閉じるボタン（丸い×） */
+.sort-badge__close {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 22px;
+    height: 22px;
+    background: #ffd24d;
+    /* 黄色の丸 */
+    color: #fff;
+    border-radius: 50%;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0;
+    line-height: 1;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
+
+/* ホバー/フォーカス */
+.sort-badge__close:hover,
+.sort-badge__close:focus {
+    transform: translateY(-1px);
+    outline: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
